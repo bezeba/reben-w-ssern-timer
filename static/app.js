@@ -73,7 +73,7 @@ async function ensureAudio() {
   return audioContext;
 }
 
-function beep({ frequency = 1300, duration = 0.28, volume = 0.9 } = {}) {
+function beep({ frequency = 200, duration = 0.8, volume = 2 } = {}) {
   if (!audioContext) return;
 
   const oscillator = audioContext.createOscillator();
