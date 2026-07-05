@@ -93,6 +93,13 @@ function beep({ frequency = 200, duration = 0.8, volume = 2 } = {}) {
   oscillator.stop(audioContext.currentTime + duration + 0.03);
 }
 
+function doubleBeep() {
+  beep({ frequency: 1600, duration: 0.18, volume: 1.0 });
+  setTimeout(() => {
+    beep({ frequency: 1600, duration: 0.18, volume: 1.0 });
+  }, 260);
+}
+
 function successBeeps() {
   beep({ frequency: 880, duration: 0.13 });
   setTimeout(() => beep({ frequency: 1040, duration: 0.13 }), 180);
@@ -199,8 +206,8 @@ function tick() {
       return;
     }
 
-    beep();
-    vibrate([100]);
+  doubleBeep();
+  vibrate([100, 80, 100]);
 
     nextBeepTime = startTime + (currentStock + 1) * intervalSeconds * 1000;
     remainingMs = nextBeepTime - performance.now();
