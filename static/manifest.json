@@ -1,7 +1,7 @@
 {
-  "name": "Reben-Intervall-Timer",
+  "name": "Rebbgut Bertram Zehnder Reben-Timer",
   "short_name": "Reben-Timer",
-  "description": "Ein einfacher Intervall-Timer zum Wässern von Reben.",
+  "description": "Intervall-Timer zum Wässern der Reben im Rebbgut Bertram Zehnder.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#eef4ec",

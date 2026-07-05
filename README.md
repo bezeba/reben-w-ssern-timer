@@ -53,3 +53,8 @@ gunicorn app:app
 ```
 
 Die App braucht keine Datenbank und keine Umgebungsvariablen.
+
+## Anpassung
+
+- Titel ergänzt mit Rebbgut Bertram Zehnder.
+- Pieps lauter, höher und etwas länger eingestellt.
