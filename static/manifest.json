@@ -1,0 +1,22 @@
+{
+  "name": "Reben-Intervall-Timer",
+  "short_name": "Reben-Timer",
+  "description": "Ein einfacher Intervall-Timer zum Wässern von Reben.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#eef4ec",
+  "theme_color": "#234b2b",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='42' fill='%23234b2b'/%3E%3Cpath d='M96 154c30-26 48-54 48-84 0-22-14-36-34-36-13 0-24 7-30 19-4-6-10-10-18-10-16 0-28 12-28 30 0 33 28 60 62 81Z' fill='%23e8f5df'/%3E%3Ccircle cx='116' cy='67' r='9' fill='%2397c46b'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='110' fill='%23234b2b'/%3E%3Cpath d='M256 410c80-70 128-144 128-224 0-59-38-96-91-96-36 0-64 20-80 52-12-17-29-27-49-27-43 0-74 32-74 80 0 87 75 159 166 215Z' fill='%23e8f5df'/%3E%3Ccircle cx='310' cy='178' r='24' fill='%2397c46b'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}

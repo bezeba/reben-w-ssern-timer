@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#234b2b">
+  <title>Reben-Intervall-Timer</title>
+  <link rel="manifest" href="/manifest.json">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div>
+        <p class="eyebrow">Wässern</p>
+        <h1>Reben-Timer</h1>
+      </div>
+      <div id="statusBadge" class="badge idle">Bereit</div>
+    </header>
+
+    <section class="card">
+      <label for="intervalInput">Intervall pro Stock</label>
+      <div class="input-row">
+        <input id="intervalInput" type="number" inputmode="decimal" min="1" max="60" step="1" value="10">
+        <span>Sekunden</span>
+      </div>
+
+      <label for="stockInput">Anzahl Stöcke</label>
+      <div class="input-row">
+        <input id="stockInput" type="number" inputmode="numeric" min="1" max="5000" step="1" value="350">
+        <span>Stöcke</span>
+      </div>
+    </section>
+
+    <section class="timer-card">
+      <div class="counter" id="stockCounter">Stock 0 von 350</div>
+      <div class="time-left" id="timeLeft">--</div>
+      <div class="subline" id="subline">Start drücken, wenn du bereit bist.</div>
+      <progress id="progressBar" value="0" max="100"></progress>
+    </section>
+
+    <section class="buttons">
+      <button id="startButton" class="start">Start</button>
+      <button id="stopButton" class="stop" disabled>Abbrechen</button>
+      <button id="testButton" class="test" type="button">Pieps testen</button>
+    </section>
+
+    <section id="warningBox" class="warning" hidden></section>
+
+    <section class="hint">
+      <strong>Wichtig:</strong> Für zuverlässigen Ton beim Wässern die App offen lassen. Die App versucht, den Bildschirm wach zu halten.
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
