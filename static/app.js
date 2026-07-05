@@ -73,7 +73,7 @@ async function ensureAudio() {
   return audioContext;
 }
 
-function beep({ frequency = 200, duration = 0.8, volume = 2 } = {}) {
+function beep({ frequency = 1200, duration = 0.8, volume = 1 } = {}) {
   if (!audioContext) return;
 
   const oscillator = audioContext.createOscillator();
@@ -93,12 +93,7 @@ function beep({ frequency = 200, duration = 0.8, volume = 2 } = {}) {
   oscillator.stop(audioContext.currentTime + duration + 0.03);
 }
 
-function doubleBeep() {
-  beep({ frequency: 1600, duration: 0.18, volume: 1.0 });
-  setTimeout(() => {
-    beep({ frequency: 1600, duration: 0.18, volume: 1.0 });
-  }, 260);
-}
+
 
 function successBeeps() {
   beep({ frequency: 880, duration: 0.13 });
@@ -206,8 +201,8 @@ function tick() {
       return;
     }
 
-  doubleBeep();
-  vibrate([100, 80, 100]);
+  beep();
+  vibrate([100]);
 
     nextBeepTime = startTime + (currentStock + 1) * intervalSeconds * 1000;
     remainingMs = nextBeepTime - performance.now();
